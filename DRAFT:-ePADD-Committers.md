@@ -26,3 +26,30 @@ The following is an alphabetized list of the current ePADD committers:
 | ---- | ------------ | ----- |
 | .. | .. | .. |
 
+## Contributor Profiles
+The ePADD project depends on the engagement and contributions of community stakeholders. As noted above, contributions can take the form of:
+
+- Documentation review and curation
+- Application testing
+- Software development
+
+### Documentor
+Documentors contribute by reviewing, correcting, updating, and enhancing the project documentation found on this wiki targeting users of ePADD.
+
+#### Skills
+- Interest in technical writing
+
+### Tester
+Testers contribute by performing and reporting on the outcomes of a wide range of tests, including performance, security, stress, regression, etc. on an on-going as well as release-time basis.
+
+#### Skills
+- Ability to deploy and configure ePADD
+- Ability to document and communicate results
+
+### Developer
+Developers contribute by writing functional and test code that fixes, hardens, and extends the ePADD codebase.
+
+#### Skills
+- Experience with software development practices
+- Experience reading and tracing multi-module codebases
+- Experience debugging issues
