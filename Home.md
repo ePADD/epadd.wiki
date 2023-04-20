@@ -1,4 +1,4 @@
-[ePADD website](https://library.stanford.edu/projects/epadd)
+[ePADD website](https://www.epaddproject.org/)
 
 ePADD is a software package developed by Stanford University's Special Collections & University Archives that supports archival processes around the appraisal, ingest, processing, discovery, and delivery of email archives.
 
